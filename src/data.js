@@ -1,8 +1,8 @@
 export const contact = {
   phone: '01948 352 847',
   tel: '+441234567890',
-  email: 'hello@wellbeinghub.co.uk',
-  address: ['12 College Street', 'Blackpool, AB1 2CD'],
+  email: 'info@wellbeinghub.co.uk',
+  address: ['12 Witton Lodge Road', 'Birmingham, B23 5LJ'],
   hours: 'Mon–Sat, 8am–8pm',
 };
 
