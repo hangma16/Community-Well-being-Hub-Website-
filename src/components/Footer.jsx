@@ -29,7 +29,7 @@ export default function Footer() {
       </div>
       <div className="wrap footer__base">
         <span>© 2026 Community Wellbeing Hub</span>
-        <span>In an emergency call 999. For urgent mental health support call 111.</span>
+        <span>In an emergency call 999. For urgent mental health support call 112.</span>
       </div>
     </footer>
   );
