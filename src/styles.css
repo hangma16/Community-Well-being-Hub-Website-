@@ -1,6 +1,5 @@
-/* Design tokens: one brand colour, neutral greys, one alert colour. All text pairs meet WCAG AA (4.5:1). */
 :root {
-  --brand: #0b5d6b;
+  --brand: #6b350b;
   --brand-d: #08444f;
   --tint: #eef4f6;
   --ink: #17232d;
