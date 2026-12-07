@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Community Wellbeing Hub: local health and wellbeing services, events and support." />
+<title>Contact · Community Wellbeing Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="topbar">
+    <div class="wrap">
+      <span>Open Mon–Sat, 8am–8pm</span>
+      <a href="tel:+441234567890">Need help? 01948 352 847</a>
+    </div>
+  </div>
+  <div class="wrap nav__row">
+    <a href="index.html" class="brand" aria-label="Community Wellbeing Hub, home">
+      <span>Community<br /><b>Wellbeing Hub</b></span>
+    </a>
+    <nav id="primary-nav" class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="events.html">Events</a>
+      <a href="news.html">News</a>
+      <a href="contact.html" class="active" aria-current="page">Contact</a>
+      <a href="book.html" class="btn btn--primary nav__cta">Book a place</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <header class="pagehead">
+    <div class="wrap">
+      <h1>Contact and support</h1>
+      <p class="lead">We usually reply within one working day. For urgent help, use the numbers on this page.</p>
+    </div>
+  </header>
+
+  <section class="section wrap split split--form">
+    <form class="card form" id="contact-form" novalidate>
+      <label class="field"><span>Your name</span><input name="name" autocomplete="name" aria-invalid="false" /><em id="e-name" class="error" hidden>Enter your name.</em></label>
+      <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" aria-invalid="false" /><em id="e-email" class="error" hidden>Enter an email address like name@example.com.</em></label>
+      <label class="field"><span>What is it about?</span>
+        <select name="topic">
+          <option>General question</option>
+          <option>Using a service</option>
+          <option>Volunteering</option>
+          <option>Feedback</option>
+          <option>Website help</option>
+        </select>
+      </label>
+      <label class="field"><span>Message</span><textarea name="msg" rows="5" aria-invalid="false"></textarea><em id="e-msg" class="error" hidden>Write a short message so we know how to help.</em></label>
+      <div><button class="btn btn--primary" type="submit">Send message</button></div>
+    </form>
+
+    <div class="card success" role="status" id="contact-sent" hidden>
+      <h2>Message sent</h2>
+      <p>Thank you, <span id="sent-name"></span>. We will reply to <span id="sent-email"></span> soon.</p>
+    </div>
+
+    <aside class="card help">
+      <h2 class="h3">Other ways to reach us</h2>
+      <dl class="facts">
+        <dt>Phone</dt><dd><a href="tel:+441234567890">01948 352 847</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@wellbeinghub.co.uk">info@wellbeinghub.co.uk</a></dd>
+        <dt>Visit</dt><dd>12 Witton Lodge Road, Birmingham, B23 5LJ<br />Mon–Sat, 8am–8pm. Step-free entrance.</dd>
+      </dl>
+      <p class="alert"><b>In an emergency</b> call 999. For urgent mental health support call 111.</p>
+    </aside>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <h2 class="footer__brand">Community Wellbeing Hub</h2>
+      <p>A free, friendly place for health, wellbeing and connection. Run with your local authority and local volunteers.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">News and stories</a></li>
+        <li><a href="book.html">Book a place</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit us</h3>
+      <address>12 Witton Lodge Road<br />Birmingham, B23 5LJ<br />Mon–Sat, 8am–8pm</address>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <p><a href="tel:+441234567890">01948 352 847</a><br /><a href="mailto:info@wellbeinghub.co.uk">info@wellbeinghub.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© 2026 Community Wellbeing Hub</span>
+    <span>In an emergency call 999. For urgent mental health support call 112.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Community Wellbeing Hub: local health and wellbeing services, events and support." />
+<title>Services · Community Wellbeing Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="topbar">
+    <div class="wrap">
+      <span>Open Mon–Sat, 8am–8pm</span>
+      <a href="tel:+441234567890">Need help? 01948 352 847</a>
+    </div>
+  </div>
+  <div class="wrap nav__row">
+    <a href="index.html" class="brand" aria-label="Community Wellbeing Hub, home">
+      <span>Community<br /><b>Wellbeing Hub</b></span>
+    </a>
+    <nav id="primary-nav" class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html" class="active" aria-current="page">Services</a>
+      <a href="events.html">Events</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="book.html" class="btn btn--primary nav__cta">Book a place</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <header class="pagehead">
+    <div class="wrap">
+      <h1>Service directory</h1>
+      <p class="lead">Choose a service to see what it offers and how to get started. All services are free.</p>
+    </div>
+  </header>
+
+  <section class="section wrap">
+    <div class="toolbar">
+      <label class="field toolbar__search" for="svc-search"><span>Search services</span>
+        <input id="svc-search" type="search" placeholder="For example: anxiety, walking, parenting" /></label>
+      <div class="chips" role="group" aria-label="Filter by category" id="svc-chips">
+        <button class="chip" aria-pressed="true" data-cat="All">All</button>
+        <button class="chip" aria-pressed="false" data-cat="Mental health">Mental health</button>
+        <button class="chip" aria-pressed="false" data-cat="Physical activity">Physical activity</button>
+        <button class="chip" aria-pressed="false" data-cat="Family support">Family support</button>
+        <button class="chip" aria-pressed="false" data-cat="Older people">Older people</button>
+        <button class="chip" aria-pressed="false" data-cat="Health advice">Health advice</button>
+        <button class="chip" aria-pressed="false" data-cat="Money and housing">Money and housing</button>
+      </div>
+    </div>
+    <p class="muted" role="status" id="svc-count">6 services shown</p>
+    <div class="grid grid--3 grid--top" id="svc-list">
+      <article class="card" data-cat="Mental health">
+        <p class="eyebrow">Mental health</p>
+        <h2 class="h3">Talking therapies</h2>
+        <p>Free, confidential counselling and group sessions with trained practitioners.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s1">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s1" hidden>
+          <ul class="ticks"><li>Walk-in or booked appointments</li><li>Adults and young people 16+</li><li>Mon–Fri, 9am–7pm</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Physical activity">
+        <p class="eyebrow">Physical activity</p>
+        <h2 class="h3">Gentle movement classes</h2>
+        <p>Chair yoga, walking groups and low-impact fitness for every ability.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s2">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s2" hidden>
+          <ul class="ticks"><li>No experience needed</li><li>Step-free access</li><li>Taster sessions every week</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Family support">
+        <p class="eyebrow">Family support</p>
+        <h2 class="h3">Family and parenting support</h2>
+        <p>Drop-ins, parenting courses and one-to-one advice for carers and families.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s3">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s3" hidden>
+          <ul class="ticks"><li>Childcare available on site</li><li>Courses of 6 weeks</li><li>Interpreters on request</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Older people">
+        <p class="eyebrow">Older people</p>
+        <h2 class="h3">Connect and chat</h2>
+        <p>Friendly coffee mornings, befriending and digital skills help for older residents.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s4">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s4" hidden>
+          <ul class="ticks"><li>Transport can be arranged</li><li>Volunteer befrienders</li><li>Weekly digital help desk</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Health advice">
+        <p class="eyebrow">Health advice</p>
+        <h2 class="h3">Health checks and advice</h2>
+        <p>Blood pressure checks, stop-smoking support and signposting to local clinics.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s5">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s5" hidden>
+          <ul class="ticks"><li>Drop-in on Tuesdays</li><li>Nurse-led sessions</li><li>Confidential</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+      <article class="card" data-cat="Money and housing">
+        <p class="eyebrow">Money and housing</p>
+        <h2 class="h3">Practical help</h2>
+        <p>Support with benefits, debt and housing worries from friendly advisers.</p>
+        <button class="disclose" aria-expanded="false" aria-controls="p-s6">What to expect<span class="chev" aria-hidden="true"></span></button>
+        <div id="p-s6" hidden>
+          <ul class="ticks"><li>By appointment</li><li>Phone or in person</li><li>Free and independent</li></ul>
+          <a href="contact.html" class="btn btn--ghost btn--sm">Ask about this service</a>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="svc-empty" hidden>No services match your search. Try a shorter word, or <a href="contact.html">ask our team</a>.</p>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <h2 class="footer__brand">Community Wellbeing Hub</h2>
+      <p>A free, friendly place for health, wellbeing and connection. Run with your local authority and local volunteers.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">News and stories</a></li>
+        <li><a href="book.html">Book a place</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit us</h3>
+      <address>12 Witton Lodge Road<br />Birmingham, B23 5LJ<br />Mon–Sat, 8am–8pm</address>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <p><a href="tel:+441234567890">01948 352 847</a><br /><a href="mailto:info@wellbeinghub.co.uk">info@wellbeinghub.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© 2026 Community Wellbeing Hub</span>
+    <span>In an emergency call 999. For urgent mental health support call 112.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

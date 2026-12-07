@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Community Wellbeing Hub: local health and wellbeing services, events and support." />
+<title>Book a place · Community Wellbeing Hub</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="nav">
+  <div class="topbar">
+    <div class="wrap">
+      <span>Open Mon–Sat, 8am–8pm</span>
+      <a href="tel:+441234567890">Need help? 01948 352 847</a>
+    </div>
+  </div>
+  <div class="wrap nav__row">
+    <a href="index.html" class="brand" aria-label="Community Wellbeing Hub, home">
+      <span>Community<br /><b>Wellbeing Hub</b></span>
+    </a>
+    <nav id="primary-nav" class="nav__links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="events.html">Events</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="book.html" class="btn btn--primary nav__cta">Book a place</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <div id="book-wizard">
+    <header class="pagehead">
+      <div class="wrap">
+        <h1>Book a place</h1>
+        <p class="lead">Three short steps. You can go back at any time.</p>
+      </div>
+    </header>
+
+    <section class="section wrap narrow">
+      <ol class="steps" aria-label="Progress" id="book-steps">
+        <li class="cur" aria-current="step"><span aria-hidden="true">1</span>Choose event<span class="sr"></span></li>
+        <li><span aria-hidden="true">2</span>Your details<span class="sr"></span></li>
+        <li><span aria-hidden="true">3</span>Check and confirm<span class="sr"></span></li>
+      </ol>
+
+      <form class="card form" id="book-form" novalidate>
+        <!-- Step 1 -->
+        <fieldset data-step="0">
+          <legend tabindex="-1">Which event would you like to join?</legend>
+          <label class="radio"><input type="radio" name="event" value="e1" data-place="Studio 1" aria-invalid="false" /><span><b>Chair yoga for beginners</b><small>Wednesday, 2 December 2026, 10:00–11:00</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e2" data-place="Family room" aria-invalid="false" /><span><b>Parent and baby drop-in</b><small>Friday, 4 December 2026, 13:30–15:00</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e3" data-place="Meeting room A" aria-invalid="false" /><span><b>Managing stress workshop</b><small>Wednesday, 9 December 2026, 18:00–19:30</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e4" data-place="Meet at main entrance" aria-invalid="false" /><span><b>Winter walking group</b><small>Saturday, 12 December 2026, 10:30–12:00</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e5" data-place="Library corner" aria-invalid="false" /><span><b>Digital skills help desk</b><small>Wednesday, 16 December 2026, 11:00–13:00</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e6" data-place="Café space" aria-invalid="false" /><span><b>Community lunch</b><small>Friday, 18 December 2026, 12:30–14:00</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e7" data-place="Quiet room" aria-invalid="false" /><span><b>Mindful mornings</b><small>Wednesday, 6 January 2027, 09:30–10:30</small></span></label>
+          <label class="radio"><input type="radio" name="event" value="e8" data-place="Kitchen studio" aria-invalid="false" /><span><b>Healthy cooking on a budget</b><small>Wednesday, 13 January 2027, 17:30–19:00</small></span></label>
+          <p class="error" id="e-event" hidden>Choose an event to continue.</p>
+        </fieldset>
+
+        <!-- Step 2 -->
+        <fieldset data-step="1" hidden>
+          <legend tabindex="-1">Tell us about you</legend>
+          <p class="muted">Booking: <b class="js-ev-title"></b>, <span class="js-ev-date"></span> <button type="button" class="textbtn" id="book-change">Change</button></p>
+          <label class="field"><span>Full name</span><input name="name" autocomplete="name" aria-invalid="false" /><em id="e-name" class="error" hidden>Enter your full name.</em></label>
+          <label class="field"><span>Email address</span><input name="email" type="email" autocomplete="email" aria-invalid="false" /><em id="e-email" class="error" hidden>Enter an email address like name@example.com.</em></label>
+          <label class="field"><span>Phone (optional)</span><input name="phone" type="tel" autocomplete="tel" /></label>
+          <label class="field"><span>Number of places</span>
+            <select name="guests"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+          </label>
+          <label class="field"><span>Access needs or questions (optional)</span><textarea name="needs" rows="3"></textarea></label>
+        </fieldset>
+
+        <!-- Step 3 -->
+        <fieldset data-step="2" hidden>
+          <legend tabindex="-1">Check your booking</legend>
+          <dl class="summary">
+            <dt>Event</dt><dd class="js-ev-title"></dd>
+            <dt>When</dt><dd><span class="js-ev-date"></span>, <span class="js-ev-time"></span></dd>
+            <dt>Where</dt><dd class="js-ev-place"></dd>
+            <dt>Name</dt><dd id="sum-name"></dd>
+            <dt>Email</dt><dd id="sum-email"></dd>
+            <dt>Places</dt><dd id="sum-guests"></dd>
+            <dt id="sum-notes-dt" hidden>Notes</dt><dd id="sum-notes" hidden></dd>
+          </dl>
+        </fieldset>
+
+        <div class="row row--between">
+          <button type="button" class="btn btn--ghost" id="book-back" hidden>Back</button>
+          <span id="book-spacer"></span>
+          <button type="submit" class="btn btn--primary" id="book-next">Continue</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <section class="section wrap narrow" id="book-done" hidden>
+    <div class="card success" role="status">
+      <p class="eyebrow">Booking confirmed · <span id="done-ref"></span></p>
+      <h1 class="h2">You are booked in, <span id="done-name"></span></h1>
+      <p>We have reserved <span id="done-places"></span> for <b class="js-ev-title"></b> on <span class="js-ev-date"></span>, <span class="js-ev-time"></span>. <span id="done-mail"></span></p>
+      <div class="row row--center"><a href="events.html" class="btn btn--primary">Back to events</a><a href="index.html" class="btn btn--ghost">Go to homepage</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <h2 class="footer__brand">Community Wellbeing Hub</h2>
+      <p>A free, friendly place for health, wellbeing and connection. Run with your local authority and local volunteers.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">News and stories</a></li>
+        <li><a href="book.html">Book a place</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit us</h3>
+      <address>12 Witton Lodge Road<br />Birmingham, B23 5LJ<br />Mon–Sat, 8am–8pm</address>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <p><a href="tel:+441234567890">01948 352 847</a><br /><a href="mailto:info@wellbeinghub.co.uk">info@wellbeinghub.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© 2026 Community Wellbeing Hub</span>
+    <span>In an emergency call 999. For urgent mental health support call 112.</span>
+  </div>
+</footer>
+
+<!-- EmailJS: sends the booking confirmation email (keys in script.js) -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

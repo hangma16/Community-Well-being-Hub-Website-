@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="UTF-8" />
@@ -8,7 +8,173 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
 </head>
-<body><div id="root"></div><script type="module" src="/src/main.jsx"></script></body>
-</html>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
 
+<header class="nav">
+  <div class="topbar">
+    <div class="wrap">
+      <span>Open Mon–Sat, 8am–8pm</span>
+      <a href="tel:+441234567890">Need help? 01948 352 847</a>
+    </div>
+  </div>
+  <div class="wrap nav__row">
+    <a href="index.html" class="brand" aria-label="Community Wellbeing Hub, home">
+      <span>Community<br /><b>Wellbeing Hub</b></span>
+    </a>
+    <nav id="primary-nav" class="nav__links" aria-label="Main">
+      <a href="index.html" class="active" aria-current="page">Home</a>
+      <a href="services.html">Services</a>
+      <a href="events.html">Events</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+      <a href="book.html" class="btn btn--primary nav__cta">Book a place</a>
+    </nav>
+    <button class="burger" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hero">
+    <div class="wrap hero__grid">
+      <div>
+        <p class="eyebrow">Free for all residents</p>
+        <h1>A welcoming place to feel better, together</h1>
+        <p class="lead">Find local health and wellbeing services, join friendly events and meet people who care. Everyone is welcome, whatever your age or background.</p>
+        <div class="row">
+          <a href="services.html" class="btn btn--primary btn--lg">Find a service</a>
+          <a href="events.html" class="btn btn--ghost btn--lg">See what is on</a>
+        </div>
+      </div>
+      <img class="hero__img" src="hero.jpg" width="600" height="600" alt="Community members gathering together for a wellbeing event" />
+    </div>
+    <dl class="wrap stats" aria-label="Key facts">
+      <div><dt>Visits last year</dt><dd>25,000+</dd></div>
+      <div><dt>Weekly sessions</dt><dd>40</dd></div>
+      <div><dt>Volunteers</dt><dd>90</dd></div>
+    </dl>
+  </section>
+
+  <section class="section wrap" aria-label="Quick actions">
+    <ul class="grid grid--4 plain">
+      <li><a href="services.html" class="card card--link"><h2 class="h4">Find support</h2><p>Browse services by need</p><span class="more" aria-hidden="true">Go</span></a></li>
+      <li><a href="events.html" class="card card--link"><h2 class="h4">Join an event</h2><p>Workshops, groups and classes</p><span class="more" aria-hidden="true">Go</span></a></li>
+      <li><a href="book.html" class="card card--link"><h2 class="h4">Book a place</h2><p>Takes about two minutes</p><span class="more" aria-hidden="true">Go</span></a></li>
+      <li><a href="contact.html" class="card card--link"><h2 class="h4">Talk to us</h2><p>Call, email or drop in</p><span class="more" aria-hidden="true">Go</span></a></li>
+    </ul>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head"><h2>How we can help</h2><a href="services.html" class="link">All services</a></div>
+      <div class="grid grid--3">
+        <article class="card">
+          <p class="eyebrow">Mental health</p>
+          <h3>Talking therapies</h3>
+          <p>Free, confidential counselling and group sessions with trained practitioners.</p>
+          <a href="services.html" class="link">Learn more<span class="sr"> about Talking therapies</span></a>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Physical activity</p>
+          <h3>Gentle movement classes</h3>
+          <p>Chair yoga, walking groups and low-impact fitness for every ability.</p>
+          <a href="services.html" class="link">Learn more<span class="sr"> about Gentle movement classes</span></a>
+        </article>
+        <article class="card">
+          <p class="eyebrow">Family support</p>
+          <h3>Family and parenting support</h3>
+          <p>Drop-ins, parenting courses and one-to-one advice for carers and families.</p>
+          <a href="services.html" class="link">Learn more<span class="sr"> about Family and parenting support</span></a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section__head"><h2>Coming up</h2><a href="events.html" class="link">Full calendar</a></div>
+    <ul class="evlist plain">
+      <li class="ev">
+        <div class="ev__date" aria-hidden="true"><b>2</b><span>Dec</span></div>
+        <div class="ev__body"><p class="eyebrow">Physical activity</p><h3>Chair yoga for beginners</h3><p class="meta">10:00–11:00 · Studio 1 · 12 places</p></div>
+        <a href="book.html?event=e1" class="btn btn--primary btn--sm">Book<span class="sr"> Chair yoga for beginners</span></a>
+      </li>
+      <li class="ev">
+        <div class="ev__date" aria-hidden="true"><b>4</b><span>Dec</span></div>
+        <div class="ev__body"><p class="eyebrow">Family support</p><h3>Parent and baby drop-in</h3><p class="meta">13:30–15:00 · Family room · 20 places</p></div>
+        <a href="book.html?event=e2" class="btn btn--primary btn--sm">Book<span class="sr"> Parent and baby drop-in</span></a>
+      </li>
+      <li class="ev">
+        <div class="ev__date" aria-hidden="true"><b>9</b><span>Dec</span></div>
+        <div class="ev__body"><p class="eyebrow">Mental health</p><h3>Managing stress workshop</h3><p class="meta">18:00–19:30 · Meeting room A · 15 places</p></div>
+        <a href="book.html?event=e3" class="btn btn--primary btn--sm">Book<span class="sr"> Managing stress workshop</span></a>
+      </li>
+      <li class="ev">
+        <div class="ev__date" aria-hidden="true"><b>12</b><span>Dec</span></div>
+        <div class="ev__body"><p class="eyebrow">Physical activity</p><h3>Winter walking group</h3><p class="meta">10:30–12:00 · Meet at main entrance · 25 places</p></div>
+        <a href="book.html?event=e4" class="btn btn--primary btn--sm">Book<span class="sr"> Winter walking group</span></a>
+      </li>
+    </ul>
+  </section>
+
+  <section class="section section--tint">
+    <div class="wrap">
+      <div class="section__head"><h2>Stories from our community</h2><a href="news.html" class="link">More stories</a></div>
+      <div class="grid grid--2">
+        <article class="card">
+          <p class="eyebrow">Success story · 20 Nov 2026</p>
+          <h3>From isolated to organising the walking group</h3>
+          <p>Margaret joined a Thursday coffee morning after losing her husband. A year on, she leads the winter walking group and has welcomed more than 60 new faces.</p>
+        </article>
+        <article class="card">
+          <p class="eyebrow">News · 12 Nov 2026</p>
+          <h3>New evening counselling sessions start in December</h3>
+          <p>Responding to resident feedback, talking therapies are now open until 7pm on weekdays, with no referral needed.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <h2>Not sure where to start?</h2>
+      <p>Pop in for a cup of tea and a chat. No appointment needed.</p>
+      <a href="contact.html" class="btn btn--light btn--lg">Contact us</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <h2 class="footer__brand">Community Wellbeing Hub</h2>
+      <p>A free, friendly place for health, wellbeing and connection. Run with your local authority and local volunteers.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="news.html">News and stories</a></li>
+        <li><a href="book.html">Book a place</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit us</h3>
+      <address>12 Witton Lodge Road<br />Birmingham, B23 5LJ<br />Mon–Sat, 8am–8pm</address>
+    </div>
+    <div>
+      <h3>Get in touch</h3>
+      <p><a href="tel:+441234567890">01948 352 847</a><br /><a href="mailto:info@wellbeinghub.co.uk">info@wellbeinghub.co.uk</a></p>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© 2026 Community Wellbeing Hub</span>
+    <span>In an emergency call 999. For urgent mental health support call 112.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
